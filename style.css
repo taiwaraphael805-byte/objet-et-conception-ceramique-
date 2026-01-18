@@ -1,0 +1,17 @@
+body{
+font-family:Arial;
+margin:0;
+background:linear-gradient(120deg,#f5f5dc,#e0c097);
+animation:bgMove 8s infinite alternate;}
+@keyframes bgMove{from{background-position:left;}to{background-position:right;}}
+header{background:#6f4e37;color:white;padding:20px;text-align:center;}
+.menu{display:flex;justify-content:center;flex-wrap:wrap;margin:30px;}
+.menu a{background:#8b5e3c;color:white;padding:15px;margin:10px;
+text-decoration:none;border-radius:8px;transition:0.3s;}
+.menu a:hover{transform:scale(1.1);background:#a47148;}
+section{max-width:900px;margin:auto;padding:20px;}
+section img{width:100%;border-radius:10px;}
+.btn-retour{display:block;width:200px;margin:30px auto;
+background:#6f4e37;color:white;text-align:center;
+padding:10px;text-decoration:none;border-radius:6px;}
+footer{background:#6f4e37;color:white;text-align:center;padding:10px;}
